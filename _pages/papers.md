@@ -8,8 +8,8 @@ layout: splash
 <br>
 
 # Head-Marsden Group Papers
-[DOI](https://arxiv.org/abs/2608.13744){: .btn .btn--primary}
-T.J. Krogmeier,  P. Venkatesh, M.Z. Fahrenbruch, A.W. Schlimgen, A. Montoya-Castillo, and K. Head-Marsden, UDesigning robust molecular spins for quantum technologies with theoretical chemistry   *arXiv*, **2608.13744** (2026).
+[DOI](https://www.sciencedirect.com/science/chapter/bookseries/pii/S1574140026000022){: .btn .btn--primary}
+T.J. Krogmeier,  P. Venkatesh, M.Z. Fahrenbruch, A.W. Schlimgen, A. Montoya-Castillo, and K. Head-Marsden, UDesigning robust molecular spins for quantum technologies with theoretical chemistry   *Annu. Rep. Comput. Chem.*, **22**, 63-114 (2026).
 
 [DOI](https://iopscience.iop.org/article/10.1088/2633-4356/aead3e){: .btn .btn--primary}
 T.J. Krogmeier, J. Bradley, A.W. Schlimgen, and K. Head-Marsden, Understanding the effects of competing spin-pair dephasing pathways in molecular spins   *Mater. Quantum Technol.*, **6 (4)**, 045901 (2026).
