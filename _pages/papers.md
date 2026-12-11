@@ -15,7 +15,7 @@ T.J. Krogmeier,  P. Venkatesh, M.Z. Fahrenbruch, A.W. Schlimgen, A. Montoya-Cast
 T.J. Krogmeier, J. Bradley, A.W. Schlimgen, and K. Head-Marsden, Understanding the effects of competing spin-pair dephasing pathways in molecular spins   *Mater. Quantum Technol.*, **6 (4)**, 045901 (2026).
 
 [DOI](https://doi.org/10.1021/acs.jpcc.6c05014){: .btn .btn--primary}
-H.M. Meyer, J. Chen, T.J. Krogmeier, A.W. Schlimgen, K. Head-Marsden, W.E. Buhro, and R.A. Loomis  Methyl Viologen Groups Bound to Pseudo-Two-Dimensional Cadmium Selenide Nanocrystals as X-Type Ligands Are More Effective Quenchers Than When Bound as L-Type Ligands *J. Phys. Chem. C*,  (2026).
+H.M. Meyer, J. Chen, T.J. Krogmeier, A.W. Schlimgen, K. Head-Marsden, W.E. Buhro, and R.A. Loomis  Methyl Viologen Groups Bound to Pseudo-Two-Dimensional Cadmium Selenide Nanocrystals as X-Type Ligands Are More Effective Quenchers Than When Bound as L-Type Ligands *J. Phys. Chem. C*, **130 (40)**, 13853–13862 (2026).
 
 [DOI](https://pubs.acs.org/doi/full/10.1021/acs.jpclett.6c00125){: .btn .btn--primary}
 T.J. Krogmeier, A.W. Schlimgen, and K. Head-Marsden, A perturbative non-Markovian treatment to low-temperature spin decoherence   *J. Phys. Chem. Lett.*, **17 (17)**, 4900–4905 (2026).
